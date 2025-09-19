@@ -1,11 +1,15 @@
 # Frequency-generator-STM32F030-AD9833-SSD1306
 
 Frequency Generator for range 1 Hz - 12,5 MHz based on AD9833
+
 (c) 2025 Alexander Graf
 
 MCU			: STM32F030F4P6
+
 Display			: OLED 128x32 based on SSD1306
+
 Control			: 2-ch. encoder with button
+
 Frequency generator	: programmable, AD9833
 
 ***
